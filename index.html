@@ -175,7 +175,6 @@ footer.f{border-top:1px solid var(--line);padding:40px 0 110px;text-align:center
 </div>
 </header>
 
-<div class="mq" aria-hidden="true"><div id="mq"></div></div>
 
 <section id="deal"><div class="wrap">
  <div class="rv"><span class="eyebrow">Comment ça marche</span>
@@ -246,8 +245,6 @@ document.querySelectorAll("[data-buy]").forEach(a=>{a.href=CHARIOW_LINK;a.target
 document.querySelectorAll("[data-wa]").forEach(a=>{a.href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent("Bonjour, j'ai une question sur le livre Rêve Ose Agis.");a.target="_blank";a.rel="noopener"});
 // nav
 const nav=document.getElementById("nav");addEventListener("scroll",()=>nav.classList.toggle("sc",scrollY>30),{passive:true});
-// marquee
-const w=["RÊVE","OSE","AGIS","DON LIBRE","SÈGLA HUMBERTO"];let m="";for(let i=0;i<14;i++)m+=w.map(x=>"<span>"+x+" ✦</span>").join("");document.getElementById("mq").innerHTML=m;
 // chapters
 const list=document.getElementById("list"),bn=document.getElementById("bn"),bt=document.getElementById("bt"),bk=document.getElementById("bk");
 function pick(i){bn.textContent=String(i+1).padStart(2,"0");bt.textContent=CHAPS[i];bk.textContent=i+1;[...list.children].forEach((b,j)=>b.classList.toggle("on",j===i))}
